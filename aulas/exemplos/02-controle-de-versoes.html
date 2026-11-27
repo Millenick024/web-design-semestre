@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dois commits de uma página | Web Design</title>
+  <link rel="stylesheet" href="base.css">
+</head>
+<body>
+  <header class="barra">
+    <div>Web Design · FACENS — <a href="../README.md">índice das aulas</a></div>
+  </header>
+  <main id="conteudo">
+    <p class="rotulo">Aula 02 · Exemplo complementar</p>
+    <h1>Dois commits de uma página</h1>
+    <p>Um commit registra uma versão dos arquivos adicionados ao Git. Faça o exercício em uma pasta de teste separada.</p>
+    <section class="bloco">
+      <h2>Versão 1: criar a página</h2>
+      <p>No terminal, crie uma pasta. Dentro dela, salve um arquivo <code>index.html</code> com <code>&lt;h1&gt;Meu portal&lt;/h1&gt;</code>.</p>
+      <pre><code>mkdir treino-web-git
+cd treino-web-git
+git init
+git add index.html
+git commit -m "Cria página inicial"</code></pre>
+    </section>
+    <section class="bloco">
+      <h2>Versão 2: mudar o título</h2>
+      <p>Salve o mesmo arquivo com <code>&lt;h1&gt;Meu portal de estudos&lt;/h1&gt;</code> e execute:</p>
+      <pre><code>git diff
+git add index.html
+git commit -m "Descreve o objetivo do portal no título"
+git log --oneline
+git diff HEAD~1 HEAD -- index.html</code></pre>
+      <p>O primeiro <code>git diff</code> compara a edição ainda não adicionada. O último compara as duas versões já registradas.</p>
+    </section>
+    <section class="bloco teste">
+      <h2>Experimente</h2>
+      <p>Confirme que há dois commits no histórico e identifique no comparativo a linha removida e a linha adicionada.</p>
+    </section>
+  </main>
+  <footer>Acervo de estudo de Web Design</footer>
+</body>
+</html>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240">
+  <rect width="640" height="240" rx="20" fill="#e6f4f8"/>
+  <g fill="none" stroke-width="5" stroke-linecap="round">
+    <path d="M40 68 Q75 51 110 68 T180 68 T250 68 T320 68 T390 68 T460 68 T530 68 T600 68" stroke="#276a8a"/>
+    <path d="M40 126 Q75 94 110 126 T180 126 T250 126 T320 126 T390 126 T460 126 T530 126 T600 126" stroke="#006b59"/>
+    <path d="M40 184 Q75 138 110 184 T180 184 T250 184 T320 184 T390 184 T460 184 T530 184 T600 184" stroke="#944b0f"/>
+  </g>
+</svg>

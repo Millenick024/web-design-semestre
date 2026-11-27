@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galeria de tópicos em Flexbox | Web Design</title>
+  <link rel="stylesheet" href="base.css">
+  <style>
+    .galeria { display: flex; flex-wrap: wrap; gap: 1rem; }
+    /* flex-basis define o tamanho inicial; min-width permite encolher em telas estreitas. */
+    .cartao { flex: 1 1 14rem; min-width: 0; padding: 1rem; border: 2px solid #34645d; border-radius: .45rem; background: #fff; }
+    .cartao h2 { margin: 0; }
+  </style>
+</head>
+<body>
+  <header class="barra">
+    <div>Web Design · FACENS — <a href="../README.md">índice das aulas</a></div>
+  </header>
+  <main id="conteudo">
+    <p class="rotulo">Aula 07 · Exemplo complementar</p>
+    <h1>Galeria de tópicos em Flexbox</h1>
+    <p>Os cartões usam borda e espaçamento interno. O contêiner Flexbox distribui os itens e os coloca em outra linha se faltar espaço.</p>
+    <section class="galeria" aria-label="Assuntos da galeria">
+      <article class="cartao"><h2>HTML</h2><p>Organiza as informações da página.</p></article>
+      <article class="cartao"><h2>CSS</h2><p>Define estilo, espaçamento e layout.</p></article>
+      <article class="cartao"><h2>JavaScript</h2><p>Adiciona comportamentos à interface.</p></article>
+    </section>
+    <p>Em cada cartão, <code>padding</code> separa o conteúdo da borda. O <code>gap</code> cria distância entre cartões.</p>
+    <section class="bloco teste">
+      <h2>Experimente</h2>
+      <p>Reduza a largura da janela até os cartões quebrarem de linha. Depois, altere o <code>gap</code> de 1rem para 2rem no inspetor.</p>
+    </section>
+  </main>
+  <footer>Acervo de estudo de Web Design</footer>
+</body>
+</html>

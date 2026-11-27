@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Painel de avisos com CSS | Web Design</title>
+  <link rel="stylesheet" href="base.css">
+  <style>
+    /* Elemento: aplica tipografia a todos os subtítulos. */
+    h2 { font-family: Georgia, serif; }
+    /* Classe: estilo compartilhado por vários avisos. */
+    .aviso { padding: .9rem; margin-block: .7rem; background: #eaf3ff; color: #193654; }
+    /* ID: cor exclusiva para o aviso que precisa de destaque. */
+    #principal { background: #fff1cc; color: #512d00; border-left: .25rem solid #946000; }
+  </style>
+</head>
+<body>
+  <header class="barra">
+    <div>Web Design · FACENS — <a href="../README.md">índice das aulas</a></div>
+  </header>
+  <main id="conteudo">
+    <p class="rotulo">Aula 06 · Exemplo complementar</p>
+    <h1>Painel de avisos com CSS</h1>
+    <p>O seletor de elemento define a tipografia dos subtítulos, a classe aplica um estilo comum aos avisos e o ID destaca um aviso específico.</p>
+    <section class="bloco">
+      <article class="aviso" id="principal">
+        <h2>Entrega do exercício</h2>
+        <p>Revise o HTML e confira os links antes de enviar.</p>
+      </article>
+      <article class="aviso">
+        <h2>Material de revisão</h2>
+        <p>Consulte o exemplo sobre <a href="07-box-model-flexbox.html">Box Model e Flexbox</a>.</p>
+      </article>
+    </section>
+    <section class="bloco teste">
+      <h2>Experimente</h2>
+      <p>Desative temporariamente a regra <code>#principal</code> no inspetor do navegador e veja quais estilos continuam nos dois avisos.</p>
+    </section>
+  </main>
+  <footer>Acervo de estudo de Web Design</footer>
+</body>
+</html>

@@ -1,5 +1,7 @@
 # Exemplos práticos
 
+Para praticar por aula, veja os [oito exemplos com os links do Canvas](../aulas/README.md).
+
 | Exemplo | O que testar |
 | --- | --- |
 | [Primeiros passos](01-primeiros-passos/index.html) | Abra a página, use o menu e clique para alternar a dica. |

@@ -7,6 +7,8 @@
 - **Atividades 4 e 5:** [Elda Doces, revisão f90f45c](https://github.com/rubensbelarmino/elda-doces/tree/f90f45c662cae80c2b8ebfc9226ca13f41d39741). A revisão é usada como referência verificável para a atividade 4, dada a divergência anotada na documentação original.
 - **Exercícios:** [C-digos-Gerais](https://github.com/Millenick024/C-digos-Gerais/tree/main), com links individuais no [índice](exercicios/README.md).
 
+- **Materiais da disciplina:** [links para as aulas 01 a 08 no Canvas da FACENS](aulas/README.md). Os exemplos do acervo são complementares.
+
 ## Para estudar
 
 - [MDN — Aprendendo desenvolvimento web](https://developer.mozilla.org/pt-BR/docs/Learn_web_development)

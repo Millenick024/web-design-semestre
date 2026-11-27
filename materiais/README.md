@@ -1,5 +1,7 @@
 # Materiais de apoio
 
+Veja também os [links das aulas no Canvas e os exemplos](../aulas/README.md), organizados na ordem da disciplina.
+
 | Arquivo | Conteúdo |
 | --- | --- |
 | [HTML semântico](01-html-semantico.md) | Estrutura, acessibilidade e formulários. |

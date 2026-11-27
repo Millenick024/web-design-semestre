@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Imagem e áudio em uma página | Web Design</title>
+  <link rel="stylesheet" href="base.css">
+</head>
+<body>
+  <header class="barra">
+    <div>Web Design · FACENS — <a href="../README.md">índice das aulas</a></div>
+  </header>
+  <main id="conteudo">
+    <p class="rotulo">Aula 04 · Exemplo complementar</p>
+    <h1>Imagem e áudio em uma página</h1>
+    <figure class="bloco">
+      <img src="ondas.svg" width="640" height="240" alt="Três ondas de amplitude crescente em um fundo azul claro">
+      <figcaption>Figura 1. Ilustração criada para o exercício de mídia.</figcaption>
+    </figure>
+    <section class="bloco">
+      <h2>Escute o sinal</h2>
+      <audio controls preload="none" aria-describedby="som-descricao">
+        <source src="sinal.wav" type="audio/wav">
+        Seu navegador não oferece reprodução de áudio.
+      </audio>
+      <p id="som-descricao">O arquivo contém três notas curtas, cada uma mais aguda que a anterior. Não há fala.</p>
+      <p><a href="sinal.wav" download>Baixar o áudio em WAV</a></p>
+    </section>
+    <section class="bloco teste">
+      <h2>Experimente</h2>
+      <p>Clique em reproduzir. Depois, no código-fonte, identifique o <code>alt</code> que descreve a imagem e o <code>&lt;figcaption&gt;</code> que dá contexto à figura.</p>
+    </section>
+  </main>
+  <footer>Acervo de estudo de Web Design</footer>
+</body>
+</html>

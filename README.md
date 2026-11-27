@@ -27,6 +27,10 @@ Os arquivos acima preservam o código de aula. O [laboratório de revisão](exer
 - [Atividade 5 — Front-end e back-end](relatorios/06-atividade-5-frontend-backend.pdf): interface, desempenho, hospedagem e envio de imagens.
 - [Relatório da Avaliação Final (AF)](relatorios/07-relatorio-af-elda-doces.pdf): estudo de caso sobre o Elda Doces como solução de comércio eletrônico.
 
+## Aulas 01 a 08
+
+[Acesse os materiais no Canvas e os oito exemplos práticos](aulas/README.md), da apresentação da disciplina ao primeiro exercício de JavaScript.
+
 ## Materiais para consulta
 
 - [Anotações do semestre](anotacoes/README.md) e [resumos por assunto](materiais/README.md).

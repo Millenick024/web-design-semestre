@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anatomia de um artigo em HTML | Web Design</title>
+  <link rel="stylesheet" href="base.css">
+</head>
+<body>
+  <header class="barra">
+    <div>Web Design · FACENS — <a href="../README.md">índice das aulas</a></div>
+  </header>
+  <main id="conteudo">
+    <p class="rotulo">Aula 03 · Exemplo complementar</p>
+    <h1>Anatomia de um artigo em HTML</h1>
+    <article class="bloco">
+      <header>
+        <h2>Do rascunho à página</h2>
+        <p>Nota de estudo · <time datetime="2026-11-27">27/11/2026</time></p>
+      </header>
+      <p>Este artigo é um conteúdo que pode ser lido sozinho, por isso foi marcado com <code>&lt;article&gt;</code>.</p>
+      <section aria-labelledby="etapas">
+        <h3 id="etapas">Etapas</h3>
+        <ol><li>Escrever o título.</li><li>Organizar o conteúdo em parágrafos.</li><li>Indicar a leitura relacionada.</li></ol>
+      </section>
+      <footer>Leitura relacionada: <a href="04-midias-html.html">Imagens e áudio em HTML</a>.</footer>
+    </article>
+    <section class="bloco">
+      <h2>Estrutura da página</h2>
+      <p>O cabeçalho geral traz a navegação; o <code>&lt;main&gt;</code> contém o assunto principal; e o rodapé geral fecha a página. Um artigo pode ter seu próprio cabeçalho e rodapé.</p>
+    </section>
+    <section class="bloco teste">
+      <h2>Experimente</h2>
+      <p>Abra o código-fonte e encontre um <code>&lt;main&gt;</code>, um <code>&lt;article&gt;</code> e os três níveis de título usados na página.</p>
+    </section>
+  </main>
+  <footer>Acervo de estudo de Web Design</footer>
+</body>
+</html>

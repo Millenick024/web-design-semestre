@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Planejador de sessões de estudo | Web Design</title>
+  <link rel="stylesheet" href="base.css">
+  <script src="planejamento.js" defer></script>
+</head>
+<body>
+  <header class="barra">
+    <div>Web Design · FACENS — <a href="../README.md">índice das aulas</a></div>
+  </header>
+  <main id="conteudo">
+    <p class="rotulo">Aula 08 · Exemplo complementar</p>
+    <h1>Planejador de sessões de estudo</h1>
+    <p>Informe quantas sessões quer planejar. O JavaScript usa variáveis, uma condição e um laço para gerar a lista.</p>
+    <section class="bloco">
+      <h2>Monte um plano</h2>
+      <form id="planejamento">
+        <label for="sessoes">Quantidade de sessões (1 a 8)</label>
+        <input id="sessoes" name="sessoes" type="number" min="1" max="8" step="1" value="3" required>
+        <button type="submit">Montar plano</button>
+      </form>
+      <p id="mensagem" role="status"></p>
+      <ol id="lista"></ol>
+    </section>
+    <section class="bloco teste">
+      <h2>Experimente</h2>
+      <p>Gere um plano com 2 sessões e depois com 5. A lista deve acompanhar a quantidade e a recomendação muda quando você passa de 3 sessões.</p>
+    </section>
+  </main>
+  <footer>Acervo de estudo de Web Design</footer>
+</body>
+</html>
