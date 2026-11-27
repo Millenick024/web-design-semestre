@@ -4,11 +4,11 @@ Use os três exercícios de aula como ponto de partida. Abra o HTML no navegador
 
 ## 1. Colorful Creature — contraste
 
-Abra o [exercício](../aula/colorful-creature.html) e observe o título e o parágrafo laranja sobre o fundo amarelo. Na regra de `h1` e na de `p`, troque temporariamente `color: orange` por `color: #35200e`. Compare a leitura antes e depois mantendo o fundo igual. Uma segunda revisão é manter apenas um `<title>` no `<head>`, pois ele define o título da aba do navegador.
+Abra o [exercício](../aula/colorful-creature.html) e observe o título e o parágrafo escuros sobre o fundo amarelo. Na regra de `h1, p`, troque temporariamente `color: #35200e` por `color: orange` para comparar com a cor do código original. Qual das duas cores facilita a leitura com o mesmo fundo? No HTML, procure também o único `<title>` no `<head>`: ele define o título da aba.
 
 ## 2. The Ocean — largura e rolagem
 
-No [exercício do oceano](../aula/oceano-overflow.html), selecione o bloco `.info`. Ele tem largura de 70%, altura de 200 pixels e `overflow: auto`. Diminua a largura da janela: o texto tende a ocupar mais linhas. Depois, desative temporariamente `height: 200px` e observe se o bloco cresce para acomodar o conteúdo. O teste ajuda a decidir quando usar rolagem interna e quando deixar o texto seguir o fluxo da página.
+No [exercício do oceano](../aula/oceano-overflow.html), selecione o bloco `.info`. Ele tem largura de 70% em telas maiores, altura de 200 pixels e `overflow: auto`. Em telas estreitas, a largura passa a 100%. Diminua a largura da janela: o texto tende a ocupar mais linhas. Depois, desative temporariamente `height: 200px` e observe se o bloco cresce para acomodar o conteúdo. O teste ajuda a decidir quando usar rolagem interna e quando deixar o texto seguir o fluxo da página.
 
 ## 3. Fontes famosas — estilos compartilhados
 

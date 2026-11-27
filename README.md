@@ -10,7 +10,7 @@ Acervo do semestre de **Web Design na FACENS**. Os exercícios individuais mostr
 | [The Ocean: Derivação de texto e fontes](exercicios/aula/oceano-overflow.html) | O que acontece quando o texto não cabe na caixa de altura fixa. |
 | [Fontes famosas](exercicios/aula/fontes-famosas.html) | Como tamanho, peso e estilo são definidos com classes de CSS. |
 
-Os arquivos acima preservam o código de aula. O [laboratório de revisão](exercicios/revisao/laboratorio-css.md) propõe mudanças para testar em uma cópia e comparar antes e depois.
+Os arquivos acima são versões revisadas dos exercícios de aula. O [índice dos exercícios](exercicios/README.md) também reúne os links dos originais. O [laboratório de revisão](exercicios/revisao/laboratorio-css.md) propõe mudanças para testar em uma cópia e comparar antes e depois.
 
 ## Atividades e projeto do Grupo A
 
@@ -37,6 +37,6 @@ O [guia das aulas](aulas/README.md) reúne os links do Canvas, **sete PDFs para 
 - [Exemplos práticos](exemplos/README.md), [questões de fixação](exercicios/revisao/questoes.md) e [gabarito comentado](exercicios/revisao/gabarito.md).
 - [Índice dos relatórios](relatorios/README.md): reúne as sete versões públicas dos PDFs, com os RAs removidos.
 
-Para testar as páginas, use **Code → Download ZIP**, extraia os arquivos e abra os HTMLs de `exercicios/aula/` ou `exemplos/` no navegador. As imagens externas dos exercícios dependem da disponibilidade dos links. Para executar o Elda Doces completo, siga as instruções do projeto original, acessível pelo guia da atividade 5.
+Para testar as páginas, use **Code → Download ZIP**, extraia os arquivos e abra os HTMLs de `aulas/exemplos/`, `exercicios/aula/` ou `exemplos/` no navegador. As ilustrações e o áudio dos exemplos estão no próprio repositório. Para executar o Elda Doces completo, siga as instruções do projeto original, acessível pelo guia da atividade 5.
 
 Veja as [referências](REFERENCIAS.md), a [nota de privacidade](PRIVACIDADE.md) e os [avisos de terceiros](THIRD_PARTY_NOTICES.md). O conteúdo próprio deste acervo usa a [Licença Apache 2.0](LICENSE); o código importado mantém a atribuição e a licença de origem quando disponível.
