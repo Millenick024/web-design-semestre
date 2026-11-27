@@ -1,34 +1,33 @@
-# Web Design | FACENS
+# Web Design na prática — Millena Silva
 
-Acervo acadêmico do Grupo A, organizado por Millena Silva para consulta e avaliação dos trabalhos do semestre. O índice reúne as cinco atividades citadas na documentação do grupo, três exercícios de aula e materiais complementares de revisão.
+Acervo do semestre de **Web Design na FACENS**. Os exercícios individuais mostram como pratiquei CSS em páginas curtas. As fichas do **Grupo A** registram as atividades da disciplina e apontam para o código do projeto **Elda Doces**.
 
-## Atividades do semestre
+## Meus exercícios de aula
 
-| Atividade | Conteúdo | Material disponível |
-| --- | --- | --- |
-| 1 | Primeiros passos com HTML, CSS, JavaScript e Git | [Ficha e exemplo reconstruído](atividades/01-primeiros-passos.md) |
-| 2 | HTML semântico: blog e navegação por âncoras | [Ficha e código no commit original](atividades/02-html-semantico.md) |
-| 3 | Elementos HTML5: formulários, listas, tabelas e mídia | [Ficha, código original e exemplo revisado](atividades/03-elementos-html5.md) |
-| 4 | Front Controller em PHP, design tokens e infraestrutura | [Ficha com links para o código do grupo](atividades/04-php-css-infraestrutura.md) |
-| 5 | Elda Doces: CSS responsivo, JavaScript e DOM | [Ficha do projeto final](projetos/elda-doces/README.md) |
+| Exercício | O que observar |
+| --- | --- |
+| [Colorful Creature](exercicios/aula/colorful-creature.html) | Como as cores de fundo e texto afetam a leitura e onde a imagem é descrita no HTML. |
+| [The Ocean: Derivação de texto e fontes](exercicios/aula/oceano-overflow.html) | O que acontece quando o texto não cabe na caixa de altura fixa. |
+| [Fontes famosas](exercicios/aula/fontes-famosas.html) | Como tamanho, peso e estilo são definidos com classes de CSS. |
 
-## Por onde começar
+Os arquivos acima preservam o código de aula. O [laboratório de revisão](exercicios/revisao/laboratorio-css.md) propõe mudanças para testar em uma cópia e comparar antes e depois.
 
-- [Anotações do semestre](anotacoes/README.md): conceitos, armadilhas e pontos de atenção.
-- [Resumos e materiais de apoio](materiais/README.md): HTML, CSS, JavaScript, Git e PHP.
-- [Exercícios de aula e revisão](exercicios/README.md): três códigos enviados pela aluna, questões de fixação e gabarito.
-- [Exemplos práticos](exemplos/README.md): páginas executáveis no navegador.
-- [Síntese dos relatórios e situação dos arquivos](relatorios/README.md): o que pôde ser conferido e o que ainda falta.
-- [Referências e revisões de origem](REFERENCIAS.md), [avisos de terceiros](THIRD_PARTY_NOTICES.md) e [privacidade](PRIVACIDADE.md).
+## Atividades e projeto do Grupo A
 
-## Como abrir os códigos
+| Atividade | Material para consultar |
+| --- | --- |
+| 1. Primeiros passos com HTML, CSS, JavaScript e Git | [Ficha e exemplo reconstruído](atividades/01-primeiros-passos.md) |
+| 2. Blog semântico e navegação por âncoras | [Ficha e código no commit original](atividades/02-html-semantico.md) |
+| 3. Formulários, listas, tabelas e mídia em HTML5 | [Ficha, código original e exemplo de revisão](atividades/03-elementos-html5.md) |
+| 4. Front Controller em PHP, design tokens e infraestrutura | [Ficha com links para o código do grupo](atividades/04-php-css-infraestrutura.md) |
+| 5. Elda Doces: CSS responsivo, JavaScript e DOM | [Guia do projeto com CSS e JS originais](projetos/elda-doces/README.md) |
 
-1. Baixe o repositório em **Code → Download ZIP** e extraia a pasta.
-2. Abra no navegador os arquivos HTML de `exemplos/` e `exercicios/aula/`. As imagens externas dos exercícios dependem da internet e da disponibilidade do provedor.
-3. Para rodar o Elda Doces completo, use o repositório original e siga as instruções do projeto em um ambiente local. As cópias de CSS e JavaScript deste acervo são para leitura, pois dependem da estrutura do site original.
+## Materiais para consulta
 
-## Sobre o acervo
+- [Anotações do semestre](anotacoes/README.md) e [resumos por assunto](materiais/README.md).
+- [Exemplos práticos](exemplos/README.md), [questões de fixação](exercicios/revisao/questoes.md) e [gabarito comentado](exercicios/revisao/gabarito.md).
+- [Síntese dos relatórios](relatorios/README.md): indica a evidência disponível para cada atividade. Os PDFs e ZIPs citados no índice original não fazem parte deste acervo.
 
-As fichas e os exemplos complementares estão identificados como tais. Os PDFs e pacotes mencionados no índice original não foram recebidos junto dos anexos da entrega e não são apresentados aqui como disponíveis. Quando um código de aula está em outro repositório, a ficha aponta para a revisão correspondente.
+Para testar as páginas, use **Code → Download ZIP**, extraia os arquivos e abra os HTMLs de `exercicios/aula/` ou `exemplos/` no navegador. As imagens externas dos exercícios dependem da disponibilidade dos links. Para executar o Elda Doces completo, siga as instruções do projeto original, acessível pelo guia da atividade 5.
 
-O conteúdo próprio do acervo usa a [licença Apache 2.0](LICENSE). O código importado preserva sua licença ou atribuição de origem; consulte os [avisos de terceiros](THIRD_PARTY_NOTICES.md).
+Veja as [referências](REFERENCIAS.md), a [nota de privacidade](PRIVACIDADE.md) e os [avisos de terceiros](THIRD_PARTY_NOTICES.md). O conteúdo próprio deste acervo usa a [Licença Apache 2.0](LICENSE); o código importado mantém a atribuição e a licença de origem quando disponível.

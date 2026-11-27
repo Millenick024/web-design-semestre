@@ -10,6 +10,10 @@
 
 Os três HTMLs reproduzem a entrega de aula. No primeiro, o HTML usa mais de um `title`; no segundo, as regras `.info` podem ser reunidas. São bons pontos para propor uma revisão. As imagens externas não foram copiadas.
 
+## Revisão prática
+
+O [laboratório de CSS](revisao/laboratorio-css.md) parte dos três códigos de aula para experimentar contraste, rolagem e seletores agrupados.
+
 ## Fixação
 
 Use o [roteiro de revisão](revisao/questoes.md) para praticar e consulte o [gabarito comentado](revisao/gabarito.md) depois.
