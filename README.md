@@ -29,7 +29,7 @@ Os arquivos acima preservam o código de aula. O [laboratório de revisão](exer
 
 ## Aulas 01 a 08
 
-[Acesse os materiais no Canvas e os oito exemplos práticos](aulas/README.md), da apresentação da disciplina ao primeiro exercício de JavaScript.
+O [guia das aulas](aulas/README.md) reúne os links do Canvas, **sete PDFs para consulta** (aulas 02 a 08) e **oito exemplos práticos**, da apresentação da disciplina ao primeiro exercício de JavaScript.
 
 ## Materiais para consulta
 
