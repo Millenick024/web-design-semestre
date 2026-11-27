@@ -1,0 +1,6 @@
+# Avisos de terceiros
+
+- O CSS e o JavaScript do Elda Doces foram importados da revisão indicada na [ficha do projeto](projetos/elda-doces/README.md). O [arquivo MIT original](projetos/elda-doces/codigo-selecionado/LICENSE) preserva os créditos do Grupo A.
+- Os exercícios de aula são derivados de desafios educacionais e preservam os nomes e links de origem. Imagens externas continuam nos provedores originais. Textos e marcas de terceiros permanecem com seus respectivos titulares.
+- As atividades 2 e 3 usam links para os repositórios do grupo. O acervo não redistribui suas mídias comerciais.
+- A licença da raiz cobre material próprio do acervo e não substitui a licença ou as atribuições dos materiais de origem.

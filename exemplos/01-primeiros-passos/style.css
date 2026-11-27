@@ -1,0 +1,6 @@
+* { box-sizing: border-box; }
+body { font: 1rem/1.6 system-ui, sans-serif; color: #182538; background: #f4f7fb; margin: 0 auto; max-width: 48rem; padding: 1.25rem; }
+header, article, aside { background: white; padding: 1.25rem; border: 1px solid #c8d4e0; border-radius: .5rem; margin-bottom: 1rem; }
+nav { display: flex; flex-wrap: wrap; gap: 1rem; }
+a { color: #124980; }
+button { font: inherit; padding: .5rem .75rem; }

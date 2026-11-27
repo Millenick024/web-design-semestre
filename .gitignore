@@ -1,0 +1,23 @@
+*.tar
+*.tar.*
+*.jar
+*.exe
+*.msi
+*.deb
+*.tgz
+*.log
+*.log.*
+*.sig
+
+.env
+.env.*
+!.env.example
+
+node_modules/
+vendor/
+.DS_Store
+Thumbs.db
+
+# Os pacotes ZIP fazem parte da entrega acadêmica.
+*.zip
+!pacotes/*.zip

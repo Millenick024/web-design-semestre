@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Elementos HTML5 em prática</title>
+  <style>
+    body { font: 1rem/1.6 system-ui, sans-serif; color: #152836; max-width: 45rem; padding: 1.25rem; margin: auto; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #8093a2; padding: .45rem; text-align: left; }
+    caption { font-weight: bold; text-align: left; }
+    label, input { display: block; }
+    input, button { font: inherit; padding: .35rem; max-width: 100%; }
+    button { margin-top: .6rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Trilha de estudos</h1>
+    <figure>
+      <img src="trilha.svg" width="240" height="64" alt="" style="max-width:100%;height:auto">
+      <figcaption>Três etapas: estruturar, estilizar e testar.</figcaption>
+    </figure>
+    <h2>Ordem sugerida</h2>
+    <ol><li>Escrever o HTML.</li><li>Aplicar CSS.</li><li>Testar no navegador.</li></ol>
+    <table>
+      <caption>Recursos usados em cada etapa</caption>
+      <thead><tr><th scope="col">Etapa</th><th scope="col">Recurso</th></tr></thead>
+      <tbody><tr><td>Estrutura</td><td>HTML</td></tr><tr><td>Aparência</td><td>CSS</td></tr></tbody>
+    </table>
+    <h2>Planeje seu próximo estudo</h2>
+    <form id="estudo">
+      <label for="tema">Tema de estudo (use um tema fictício)</label>
+      <input id="tema" required maxlength="50">
+      <button type="submit">Testar formulário</button>
+    </form>
+    <p id="resposta" role="status"></p>
+  </main>
+  <script>
+    document.querySelector('#estudo').addEventListener('submit', (evento) => {
+      evento.preventDefault();
+      const tema = document.querySelector('#tema').value.trim();
+      document.querySelector('#resposta').textContent = tema ? 'Tema escolhido: ' + tema : 'Digite um tema.';
+    });
+  </script>
+</body>
+</html>

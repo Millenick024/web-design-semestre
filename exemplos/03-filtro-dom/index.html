@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Filtro de projetos com JavaScript</title>
+  <style>
+    :root { --espaco: 1rem; --borda: #a5bacb; }
+    body { font: 1rem/1.6 system-ui, sans-serif; color: #182538; background: #f4f7fb; margin: auto; max-width: 54rem; padding: 1.25rem; }
+    select { font: inherit; padding: .35rem; }
+    .cartoes { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%, 14rem), 1fr)); gap:var(--espaco); }
+    article { padding:var(--espaco); border:1px solid var(--borda); background:white; border-radius:.5rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Projetos de estudo</h1>
+    <label for="categoria">Categoria:</label>
+    <select id="categoria">
+      <option value="todos">Todas</option>
+      <option value="html">HTML</option>
+      <option value="css">CSS</option>
+      <option value="js">JavaScript</option>
+      <option value="php">PHP</option>
+    </select>
+    <p id="contagem" role="status">3 projetos encontrados.</p>
+    <div class="cartoes">
+      <article data-categoria="html"><h2>Blog semântico</h2><p>Hierarquia de títulos e navegação.</p></article>
+      <article data-categoria="css"><h2>Galeria responsiva</h2><p>Colunas que se adaptam à largura.</p></article>
+      <article data-categoria="js"><h2>Filtro por categoria</h2><p>Eventos e atualização da interface.</p></article>
+    </div>
+  </main>
+  <script>
+    const seletor = document.querySelector('#categoria');
+    const cartoes = document.querySelectorAll('[data-categoria]');
+    const contagem = document.querySelector('#contagem');
+
+    function filtrar() {
+      let total = 0;
+      for (const cartao of cartoes) {
+        const visivel = seletor.value === 'todos' || cartao.dataset.categoria === seletor.value;
+        cartao.hidden = !visivel;
+        if (visivel) total++;
+      }
+      contagem.textContent = total === 0 ? 'Nenhum projeto encontrado.' :
+        total === 1 ? '1 projeto encontrado.' : total + ' projetos encontrados.';
+    }
+
+    seletor.addEventListener('change', filtrar);
+    filtrar();
+  </script>
+</body>
+</html>
