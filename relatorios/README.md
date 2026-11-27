@@ -1,13 +1,13 @@
-# Síntese dos relatórios
+# Relatórios das atividades — Grupo A
 
-Esta página registra as evidências disponíveis da disciplina. A numeração segue o índice do Grupo A; nomes e versões dos documentos podem ser diferentes dos nomes das fichas.
-
-| Atividade | Evidência disponível no acervo | Relatório original |
+| Atividade | Tema | Versão pública |
 | --- | --- | --- |
-| 1 | O texto do relatório consultado descreve a criação do HTML, navegação com âncoras e versionamento no Git. Foi usado como base para o exemplo reconstruído. | PDF público não incluído. |
-| 2 | O commit indicado contém a estrutura do blog para inspeção. | PDF público não incluído. |
-| 3 | A revisão indicada contém arquivos de HTML, CSS, JavaScript e mídia. O exemplo local complementa a revisão dos elementos HTML5. | PDF público não incluído. |
-| 4 | O índice relaciona Front Controller, CSS e infraestrutura ao projeto Elda e registra uma divergência nos links do v7.2. | PDF público não incluído. |
-| 5 | A revisão identificada do Elda Doces dá acesso ao código e à documentação do projeto. | PDF público não incluído. |
+| 1 | Primeira página, navegação e publicação com Git | [PDF](01-primeiros-passos-git.pdf) |
+| 2 | Blog semântico e organização de HTML, CSS e JavaScript | [PDF](02-blog-html-semantico.pdf) |
+| 3 | Elementos do HTML5: formulários, listas, tabelas e mídia | [PDF](03-elementos-html5.pdf) |
+| 4 | Elda Doces: Front Controller, CSS e infraestrutura | [PDF](04-php-css-infraestrutura.pdf) |
+| 5 | Elda Doces: interface responsiva e interações com JavaScript | [PDF](05-elda-doces-projeto-final.pdf) |
 
-Os arquivos de texto anexados nesta entrega descreviam PDFs públicos e ZIPs de cada atividade, mas esses arquivos não vieram junto. Os relatórios originais ficam fora deste acervo para preservar os dados acadêmicos e evitar publicar capturas de terminal. Para complementar a entrega, use somente as versões públicas revisadas.
+Os PDFs mantêm os créditos do Grupo A. Os números de RA foram removidos do texto e das capas. Capturas de terminal e outras imagens que podiam expor dados locais foram omitidas ou recortadas. Os exemplos de configuração do Git nas atividades 1 e 2 foram substituídos por exemplos genéricos.
+
+[Voltar ao índice do acervo](../README.md)

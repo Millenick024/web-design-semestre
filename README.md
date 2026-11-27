@@ -1,6 +1,6 @@
 # Web Design na prática — Millena Silva
 
-Acervo do semestre de **Web Design na FACENS**. Os exercícios individuais mostram como pratiquei CSS em páginas curtas. As fichas do **Grupo A** registram as atividades da disciplina e apontam para o código do projeto **Elda Doces**.
+Acervo do semestre de **Web Design na FACENS**. Os exercícios individuais mostram como pratiquei CSS em páginas curtas. As fichas e os relatórios do **Grupo A** registram as atividades da disciplina e apontam para o código do projeto **Elda Doces**.
 
 ## Meus exercícios de aula
 
@@ -14,19 +14,19 @@ Os arquivos acima preservam o código de aula. O [laboratório de revisão](exer
 
 ## Atividades e projeto do Grupo A
 
-| Atividade | Material para consultar |
-| --- | --- |
-| 1. Primeiros passos com HTML, CSS, JavaScript e Git | [Ficha e exemplo reconstruído](atividades/01-primeiros-passos.md) |
-| 2. Blog semântico e navegação por âncoras | [Ficha e código no commit original](atividades/02-html-semantico.md) |
-| 3. Formulários, listas, tabelas e mídia em HTML5 | [Ficha, código original e exemplo de revisão](atividades/03-elementos-html5.md) |
-| 4. Front Controller em PHP, design tokens e infraestrutura | [Ficha com links para o código do grupo](atividades/04-php-css-infraestrutura.md) |
-| 5. Elda Doces: CSS responsivo, JavaScript e DOM | [Guia do projeto com CSS e JS originais](projetos/elda-doces/README.md) |
+| Atividade | Material para consultar | Relatório |
+| --- | --- | --- |
+| 1. Primeiros passos com HTML, CSS, JavaScript e Git | [Ficha e exemplo reconstruído](atividades/01-primeiros-passos.md) | [Abrir PDF](relatorios/01-primeiros-passos-git.pdf) |
+| 2. Blog semântico e navegação por âncoras | [Ficha e código no commit original](atividades/02-html-semantico.md) | [Abrir PDF](relatorios/02-blog-html-semantico.pdf) |
+| 3. Formulários, listas, tabelas e mídia em HTML5 | [Ficha, código original e exemplo de revisão](atividades/03-elementos-html5.md) | [Abrir PDF](relatorios/03-elementos-html5.pdf) |
+| 4. Front Controller em PHP, design tokens e infraestrutura | [Ficha com links para o código do grupo](atividades/04-php-css-infraestrutura.md) | [Abrir PDF](relatorios/04-php-css-infraestrutura.pdf) |
+| 5. Elda Doces: CSS responsivo, JavaScript e DOM | [Guia do projeto com CSS e JS originais](projetos/elda-doces/README.md) | [Abrir PDF](relatorios/05-elda-doces-projeto-final.pdf) |
 
 ## Materiais para consulta
 
 - [Anotações do semestre](anotacoes/README.md) e [resumos por assunto](materiais/README.md).
 - [Exemplos práticos](exemplos/README.md), [questões de fixação](exercicios/revisao/questoes.md) e [gabarito comentado](exercicios/revisao/gabarito.md).
-- [Síntese dos relatórios](relatorios/README.md): indica a evidência disponível para cada atividade. Os PDFs e ZIPs citados no índice original não fazem parte deste acervo.
+- [Índice dos relatórios](relatorios/README.md): reúne as cinco versões públicas dos PDFs, com os RAs removidos.
 
 Para testar as páginas, use **Code → Download ZIP**, extraia os arquivos e abra os HTMLs de `exercicios/aula/` ou `exemplos/` no navegador. As imagens externas dos exercícios dependem da disponibilidade dos links. Para executar o Elda Doces completo, siga as instruções do projeto original, acessível pelo guia da atividade 5.
 
