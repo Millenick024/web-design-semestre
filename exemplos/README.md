@@ -1,6 +1,6 @@
 # Exemplos práticos
 
-Para praticar por aula, veja os [oito exemplos com os links do Canvas](../aulas/README.md).
+Para praticar por aula, veja os [sete exemplos com os links do Canvas](../aulas/README.md).
 
 | Exemplo | O que testar |
 | --- | --- |
